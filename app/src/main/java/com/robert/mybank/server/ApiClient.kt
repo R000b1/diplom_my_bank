@@ -9,7 +9,7 @@ object ApiClient {
 
     // 🔧 поменяй если нужно
     //private const val BASE_URL = "https://xn--19-vlchffnj3a.xn--p1ai/robert/api/"
-    private const val BASE_URL = "https://комплит19.рф/robert/api/"
+    private const val BASE_URL = "https://c9bf079ec8af.hosting.myjino.ru/robert/api/"
 
     val api: ApiService by lazy {
         val logger = HttpLoggingInterceptor().apply {

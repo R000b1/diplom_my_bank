@@ -21,9 +21,11 @@ import java.math.BigDecimal
 import java.math.RoundingMode
 import android.Manifest
 import android.content.pm.PackageManager
+
 import android.speech.RecognitionListener
 import android.speech.RecognizerIntent
 import android.speech.SpeechRecognizer
+
 import android.util.Log
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
@@ -35,8 +37,7 @@ class MainActivity : AppCompatActivity() {
     private var restartRunnable: Runnable? = null
 
     private val voiceHandler = android.os.Handler(android.os.Looper.getMainLooper())
-    private var restartPosted = false
-    private val restartDelayMs = 1500L
+
     private var isTargetsDialogVisible = false
     private val REQ_AUDIO = 101
 

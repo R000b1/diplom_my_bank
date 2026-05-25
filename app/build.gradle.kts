@@ -5,6 +5,8 @@ plugins {
 
 android {
     namespace = "com.robert.mybank"
+    compileSdk = 36
+
     compileSdk {
         version = release(36)
     }
